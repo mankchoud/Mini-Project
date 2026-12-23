@@ -7,7 +7,12 @@ terraform {
   }
 
   required_version = ">= 1.10"
+
+  backend "s3" {
+    key = "global/s3/terraform.tfstate"
+  }
 }
+
 
 # Configure the AWS Provider
 provider "aws" {
