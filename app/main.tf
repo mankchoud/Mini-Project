@@ -41,7 +41,14 @@ module "sg" {
 
 
 
+module "ec2" {
 
+  source = "../modules/ec2"
+
+  vpc_security_group_ids = [module.sg.security_group_id]
+
+  ssh_public_key_path = var.public_key_path
+}
 
 
 

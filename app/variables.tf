@@ -4,3 +4,9 @@ variable "ssh_allowed_cidr" {
 
 
 }
+
+variable "public_key_path" {
+  description = "local path to the ssh key "
+  type        = string
+
+}
